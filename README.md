@@ -1,34 +1,31 @@
-# 👨‍💻 Mi Repositorio de Proyectos
+# Jan Carlos Jaimes Liones
 
-Bienvenido a mi repositorio de proyectos. Soy un desarrollador full stack con experiencia en PHP nativo y actualmente estoy aprendiendo Laravel. Este repositorio contiene mis proyectos, ejercicios y experimentos a medida que desarrollo mis habilidades en programación y desarrollo web.
+**Director de SoftSisPro** · Full Stack PHP · Automation Builder · AI Agent Architect
 
-## 📚 Sobre Mí
+En [SoftSisPro](https://softsispro.com) desarrollo software a la medida y automatización con inteligencia artificial para pymes en Colombia. El stack principal es **PHP, Laravel y FilamentPHP**, junto con automatización de procesos y agentes de IA.
 
-- **Nombre:** Jan Carlos Jaimes Liones
-- **Rol:** Desarrollador Full Stack
-- **Habilidades:** 
-  - PHP (Nativo y Laravel)
-  - HTML
-  - CSS (Bootstrap)
-  - JavaScript (Básico)
-  - jQuery
-- **Formación:** Autodidacta a través de cursos en línea y tutoriales en YouTube.
-- **Meta:** Crear una empresa de desarrollo.
+También hemos creado un producto propio, **Credit Control**.
 
-## 📈 Habilidades y Conocimientos
+## En qué trabajo
 
-- **Lógica de Negocio:** Tengo un fuerte enfoque en la creación de lógica de negocio eficiente y efectiva.
-- **Desarrollo Web:** Me apasiona la programación y disfruto resolver problemas complejos mediante el desarrollo de aplicaciones web.
+- Sistemas de gestión y puntos de venta a la medida (ciclo completo: estudio, diseño, desarrollo, despliegue y soporte)
+- Agentes de IA y automatización de procesos
+- Landing pages y tiendas en línea
 
-## 📬 Contacto
+## Tecnología
 
-Si deseas conectarte conmigo, no dudes en enviarme un correo a [softsispro@gmail.com](mailto:softsispro@gmail.com) o visitar mi perfil de [Linkedin](https://www.linkedin.com/in/jacajali/) para saber más sobre mí.
+PHP · Laravel · FilamentPHP · MySQL · n8n · Docker · PWA
 
-## 📝 Licencia
+## Algunos repositorios
 
-Este proyecto está bajo la Licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+- [local-development-stack-with-docker](https://github.com/SoftSisPro/local-development-stack-with-docker) — entorno local con Docker para proyectos Laravel y PHP
+- [project-laravel-filament-intranet](https://github.com/SoftSisPro/project-laravel-filament-intranet) — intranet con Laravel y FilamentPHP
+- [python-video-intro-upload](https://github.com/SoftSisPro/python-video-intro-upload) — herramienta para unir un intro a un vídeo y subirlo
+- [laravel-adminlte3-skeleton](https://github.com/SoftSisPro/laravel-adminlte3-skeleton) — esqueleto con AdminLTE 3
 
----
+## Contacto
 
-¡Gracias por visitar mi repositorio! Espero que encuentres mis proyectos interesantes y útiles. 
-
+- Sitio: [softsispro.com](https://softsispro.com)
+- LinkedIn: [jacajali](https://www.linkedin.com/in/jacajali)
+- X: [@jacajali](https://x.com/jacajali)
+- Correo: [softsispro@gmail.com](mailto:softsispro@gmail.com) · [info@softsispro.com](mailto:info@softsispro.com)
